@@ -1,5 +1,49 @@
 [
   {
+    "filename": "L1004169.jpg",
+    "image": "/img/photos/L1004169.jpg",
+    "thumbnail": "/img/thumbnails/L1004169.jpg",
+    "opengraph": "/img/open-graph/L1004169.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 6400,
+    "shutterSpeed": "1/15",
+    "aperture": "f/3.5",
+    "dateTaken": "2026:12:07 22:52:03",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.515508,
+      "lon": -0.197486
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Royal Post's Midnight Confessor",
+    "alt": "A laughing woman in a long black leather trench coat leans against a British Royal Mail post box on a London street at night, raising one hand in a playful gesture while holding a cigarette in the other, captured in black and white.",
+    "tags": [
+      "black and white",
+      "woman",
+      "night",
+      "urban",
+      "London street",
+      "portrait",
+      "laughter",
+      "cinematic",
+      "noir",
+      "trench coat",
+      "outdoor",
+      "street",
+      "moody",
+      "dark",
+      "atmospheric",
+      "Royal Mail",
+      "happiness"
+    ],
+    "dateAdded": "2026-12-12T04:00:54.217Z"
+  },
+  {
     "filename": "DSC09856.jpg",
     "image": "/img/photos/DSC09856.jpg",
     "thumbnail": "/img/thumbnails/DSC09856.jpg",
