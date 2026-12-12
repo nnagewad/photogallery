@@ -1,5 +1,42 @@
 [
   {
+    "filename": "L1004043.jpg",
+    "image": "/img/photos/L1004043.jpg",
+    "thumbnail": "/img/thumbnails/L1004043.jpg",
+    "opengraph": "/img/open-graph/L1004043.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 1600,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2026:12:05 15:19:44",
+    "dimensions": {
+      "width": 1368,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.531803,
+      "lon": -0.12103100000000001
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Café Oracle's Downward Reverie",
+    "alt": "A black and white portrait of a woman with long curly dark hair, eyes downcast, wearing a knitted vest over a white shirt, seated in a café with shelves and framed art visible in the background.",
+    "tags": [
+      "black and white",
+      "portrait",
+      "woman",
+      "café",
+      "curly hair",
+      "contemplation",
+      "introspective",
+      "bokeh",
+      "candid",
+      "indoor"
+    ],
+    "dateAdded": "2026-12-12T04:34:24.977Z"
+  },
+  {
     "filename": "L1004147.jpg",
     "image": "/img/photos/L1004147.jpg",
     "thumbnail": "/img/thumbnails/L1004147.jpg",
