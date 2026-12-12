@@ -1,5 +1,52 @@
 [
   {
+    "filename": "L1004147.jpg",
+    "image": "/img/photos/L1004147.jpg",
+    "thumbnail": "/img/thumbnails/L1004147.jpg",
+    "opengraph": "/img/open-graph/L1004147.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 3200,
+    "shutterSpeed": "1/15",
+    "aperture": "f/4.5",
+    "dateTaken": "2026:12:07 22:05:23",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.51545,
+      "lon": -0.197453
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Cracker Crown's Festive Testimony",
+    "alt": "A black and white photograph of a woman wearing novelty Christmas tree glasses and a paper crown from a cracker, holding a small piece of paper and smiling mischievously at a holiday dinner table in a pub. Behind her, a bearded man in a suit wears sparkly novelty glasses, and another person with snowman glasses is partially visible. Framed artwork and string lights decorate the dark walls.",
+    "tags": [
+      "black and white",
+      "pub",
+      "interior",
+      "woman",
+      "man",
+      "glasses",
+      "string lights",
+      "candid",
+      "dining",
+      "gathering",
+      "Christmas",
+      "festive",
+      "holiday",
+      "celebration",
+      "group dining",
+      "warm lighting",
+      "documentary",
+      "noir",
+      "bar",
+      "framed art"
+    ],
+    "dateAdded": "2026-12-12T04:17:20.409Z"
+  },
+  {
     "filename": "L1004169.jpg",
     "image": "/img/photos/L1004169.jpg",
     "thumbnail": "/img/thumbnails/L1004169.jpg",
