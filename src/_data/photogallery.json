@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004036.jpg",
+    "image": "/img/photos/L1004036.jpg",
+    "thumbnail": "/img/thumbnails/L1004036.jpg",
+    "opengraph": "/img/open-graph/L1004036.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 1600,
+    "shutterSpeed": "1/500",
+    "aperture": "f/3.5",
+    "dateTaken": "2026:12:04 09:10:34",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.471438,
+      "lon": -0.437394
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Altitude of Unspoken Thoughts",
+    "alt": "A silhouetted passenger gazes out of a bright airplane window in a darkened cabin, with seatback entertainment screens visible in the adjacent empty seats.",
+    "tags": [
+      "silhouette",
+      "window",
+      "passenger",
+      "journey",
+      "travel",
+      "aircraft",
+      "contemplation",
+      "cinematic",
+      "interior",
+      "dramatic lighting",
+      "solitude",
+      "introspective",
+      "moody",
+      "dark",
+      "low light"
+    ],
+    "dateAdded": "2026-12-12T04:48:26.895Z"
+  },
+  {
     "filename": "L1004043.jpg",
     "image": "/img/photos/L1004043.jpg",
     "thumbnail": "/img/thumbnails/L1004043.jpg",
