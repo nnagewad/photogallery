@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004188.jpg",
+    "image": "/img/photos/L1004188.jpg",
+    "thumbnail": "/img/thumbnails/L1004188.jpg",
+    "opengraph": "/img/open-graph/L1004188.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 1600,
+    "shutterSpeed": "1/60",
+    "aperture": "f/6.3",
+    "dateTaken": "2026:12:12 16:59:01",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 43.654485,
+      "lon": -79.391308
+    },
+    "localized": "Toronto",
+    "country": "Canada",
+    "title": "The Trolley's Violet Passage",
+    "alt": "A Toronto streetcar glides through an intersection at dusk, silhouetted pedestrians crossing beneath a web of overhead wires, with the illuminated facade of a French bar and the curved glass roof of the Art Gallery of Ontario visible against a purple twilight sky.",
+    "tags": [
+      "Toronto",
+      "streetcar",
+      "urban",
+      "twilight",
+      "silhouette",
+      "people walking",
+      "power lines",
+      "cinematic",
+      "moody",
+      "night",
+      "atmospheric",
+      "transport",
+      "urban architecture",
+      "street scene",
+      "Canada"
+    ],
+    "dateAdded": "2026-12-13T03:06:36.309Z"
+  },
+  {
     "filename": "L1004036.jpg",
     "image": "/img/photos/L1004036.jpg",
     "thumbnail": "/img/thumbnails/L1004036.jpg",
