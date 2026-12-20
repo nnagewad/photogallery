@@ -1,5 +1,52 @@
 [
   {
+    "filename": "L1004113.jpg",
+    "image": "/img/photos/L1004113.jpg",
+    "thumbnail": "/img/thumbnails/L1004113.jpg",
+    "opengraph": "/img/open-graph/L1004113.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/1000",
+    "aperture": "f/9.0",
+    "dateTaken": "2026:12:07 12:02:19",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.539508,
+      "lon": -0.160764
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Skyline Witnesses of Primrose Hill",
+    "alt": "Groups of people in winter coats stand and sit on benches at the top of Primrose Hill, London, with the city skyline including The Shard and BT Tower visible in the hazy distance beneath a dramatic blue sky with wispy clouds.",
+    "tags": [
+      "Primrose Hill",
+      "London",
+      "skyline",
+      "cityscape",
+      "silhouette",
+      "urban",
+      "outdoor",
+      "crowd",
+      "contemplation",
+      "cinematic",
+      "atmospheric",
+      "dramatic sky",
+      "clouds",
+      "people walking",
+      "park",
+      "gathering",
+      "winter",
+      "observation",
+      "The Shard",
+      "BT Tower"
+    ],
+    "dateAdded": "2026-12-20T03:14:19.320Z"
+  },
+  {
     "filename": "L1004188.jpg",
     "image": "/img/photos/L1004188.jpg",
     "thumbnail": "/img/thumbnails/L1004188.jpg",
