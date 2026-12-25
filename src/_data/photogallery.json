@@ -148,9 +148,12 @@
       "width": 1365,
       "height": 2048
     },
-    "gps": null,
-    "localized": null,
-    "country": null,
+    "gps": {
+      "lat": 51.47029,
+      "lon": -0.45205
+    },
+    "localized": "London",
+    "country": "United Kingdom",
     "title": "The Glass Corridor's Joyful Confessor",
     "alt": "A middle-aged woman with dark shoulder-length hair smiles warmly at the camera while leaning against a metal railing in a modern glass-walled building. She wears a black quilted jacket and carries a chain-strap bag with a smartphone visible in her hand.",
     "tags": [
