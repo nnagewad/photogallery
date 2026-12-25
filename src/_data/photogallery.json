@@ -1,5 +1,47 @@
 [
   {
+    "filename": "DSC01839.jpg",
+    "image": "/img/photos/DSC01839.jpg",
+    "thumbnail": "/img/thumbnails/DSC01839.jpg",
+    "opengraph": "/img/open-graph/DSC01839.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 250,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2025:03:22 08:13:55",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 35.705745,
+      "lon": 139.751876
+    },
+    "localized": "Bunkyō",
+    "country": "Japan",
+    "title": "The Cowboy's Foreign Innings",
+    "alt": "A man wearing a dark brown cowboy hat and a baseball jersey holds a plastic cup while standing among a dense crowd of spectators at a baseball game inside a large domed stadium, with the bright green field visible in the background.",
+    "tags": [
+      "stadium",
+      "sports",
+      "crowd",
+      "Japan",
+      "baseball",
+      "cowboy hat",
+      "spectator",
+      "candid",
+      "documentary",
+      "depth of field",
+      "indoor",
+      "jersey",
+      "cultural contrast",
+      "gathering",
+      "bokeh"
+    ],
+    "dateAdded": "2026-12-25T20:59:45.173Z"
+  },
+  {
     "filename": "DSC01504.jpg",
     "image": "/img/photos/DSC01504.jpg",
     "thumbnail": "/img/thumbnails/DSC01504.jpg",
