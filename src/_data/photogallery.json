@@ -1,5 +1,52 @@
 [
   {
+    "filename": "L1004062.jpg",
+    "image": "/img/photos/L1004062.jpg",
+    "thumbnail": "/img/thumbnails/L1004062.jpg",
+    "opengraph": "/img/open-graph/L1004062.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 100,
+    "shutterSpeed": "1",
+    "aperture": "f/6.3",
+    "dateTaken": "2026:12:06 00:18:58",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.587475,
+      "lon": -0.16547499999999998
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Elfing Phantom of East Finchley",
+    "alt": "A long-exposure photograph of East Finchley London Underground station platform, showing a motion-blurred train streaking past with red and white light trails, while two distant figures wait on the platform. A Boots pharmacy advertisement reading 'Feeling Elfing Great' is mounted on the dark brick wall, alongside the iconic red and blue London Underground roundel sign. CCTV cameras and fluorescent strip lights line the ceiling above.",
+    "tags": [
+      "underground",
+      "London",
+      "subway",
+      "urban transit",
+      "motion blur",
+      "train",
+      "platform",
+      "night",
+      "atmospheric",
+      "dark",
+      "brick wall",
+      "advertising",
+      "fluorescent lighting",
+      "transport",
+      "cinematic",
+      "CCTV",
+      "corridor",
+      "moody",
+      "journey",
+      "speed"
+    ],
+    "dateAdded": "2026-12-25T15:35:36.763Z"
+  },
+  {
     "filename": "L1004066.jpg",
     "image": "/img/photos/L1004066.jpg",
     "thumbnail": "/img/thumbnails/L1004066.jpg",
