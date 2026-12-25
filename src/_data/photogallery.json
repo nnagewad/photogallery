@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004232.jpg",
+    "image": "/img/photos/L1004232.jpg",
+    "thumbnail": "/img/thumbnails/L1004232.jpg",
+    "opengraph": "/img/open-graph/L1004232.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/8.0",
+    "dateTaken": "2026:12:25 13:16:10",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 43.535673,
+      "lon": -79.598649
+    },
+    "localized": "Mississauga",
+    "country": "Canada",
+    "title": "The Storm Oracle's Golden Threshold",
+    "alt": "A dramatic seascape at sunset showing dark, brooding storm clouds dominating the sky above a calm lake, with a narrow band of golden orange light glowing along the horizon and reflected in rippling waves below.",
+    "tags": [
+      "seascape",
+      "sunset",
+      "dramatic sky",
+      "clouds",
+      "water",
+      "horizon",
+      "moody",
+      "dark",
+      "golden",
+      "orange",
+      "waves",
+      "coastal",
+      "atmospheric",
+      "landscape",
+      "nature"
+    ],
+    "dateAdded": "2026-12-25T17:26:05.989Z"
+  },
+  {
     "filename": "L1004053.jpg",
     "image": "/img/photos/L1004053.jpg",
     "thumbnail": "/img/thumbnails/L1004053.jpg",
