@@ -1,5 +1,48 @@
 [
   {
+    "filename": "L1004086.jpg",
+    "image": "/img/photos/L1004086.jpg",
+    "thumbnail": "/img/thumbnails/L1004086.jpg",
+    "opengraph": "/img/open-graph/L1004086.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/16.0",
+    "dateTaken": "2026:12:07 10:57:27",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.556019,
+      "lon": -0.166722
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Brick Oracle's Winter Meridian",
+    "alt": "A winter street scene in London with dramatic sun flare bursting between a Victorian red-brick corner building and bare trees, as pedestrians walk along the pavement past a café storefront, with two women in dark coats foregrounded in the middle distance and a man using a phone in the right foreground.",
+    "tags": [
+      "London",
+      "lens flare",
+      "sunlight",
+      "winter",
+      "urban",
+      "street scene",
+      "Victorian architecture",
+      "brick buildings",
+      "candid",
+      "people walking",
+      "cinematic",
+      "documentary",
+      "atmospheric",
+      "golden hour",
+      "bare trees",
+      "Hampstead Heath"
+    ],
+    "dateAdded": "2026-12-25T16:19:48.589Z"
+  },
+  {
     "filename": "L1004084.jpg",
     "image": "/img/photos/L1004084.jpg",
     "thumbnail": "/img/thumbnails/L1004084.jpg",
