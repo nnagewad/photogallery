@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004066.jpg",
+    "image": "/img/photos/L1004066.jpg",
+    "thumbnail": "/img/thumbnails/L1004066.jpg",
+    "opengraph": "/img/open-graph/L1004066.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.7",
+    "dateTaken": "2026:12:06 13:13:33",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.499208,
+      "lon": -0.075314
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Corrugated Oracle's Winter Vigil",
+    "alt": "A man wearing dark sunglasses and a black baseball cap smiles subtly at the camera. He is dressed in a navy blue puffer jacket and stands in front of a corrugated metal shutter adorned with vertical strands of unlit string lights.",
+    "tags": [
+      "portrait",
+      "man",
+      "sunglasses",
+      "baseball cap",
+      "winter",
+      "urban",
+      "string lights",
+      "cinematic",
+      "dark",
+      "moody",
+      "atmospheric",
+      "outdoor",
+      "puffer jacket",
+      "corrugated metal",
+      "documentary"
+    ],
+    "dateAdded": "2026-12-25T15:34:05.831Z"
+  },
+  {
     "filename": "L1004067.jpg",
     "image": "/img/photos/L1004067.jpg",
     "thumbnail": "/img/thumbnails/L1004067.jpg",
