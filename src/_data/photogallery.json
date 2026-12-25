@@ -1,5 +1,49 @@
 [
   {
+    "filename": "L1004103.jpg",
+    "image": "/img/photos/L1004103.jpg",
+    "thumbnail": "/img/thumbnails/L1004103.jpg",
+    "opengraph": "/img/open-graph/L1004103.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/2000",
+    "aperture": "f/5.6",
+    "dateTaken": "2026:12:07 11:49:56",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.543217,
+      "lon": -0.154833
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Doodler's Iron Meridian",
+    "alt": "Black and white photograph of a graffiti-covered iron bridge in London, with a pedestrian walkway stretching into the distance. A man carrying camera equipment walks in the foreground on the right, while another figure walks ahead in the middle distance. The bridge railings are decorated with Mr. Doodle street art. Buildings and a dramatic sky are visible in the background.",
+    "tags": [
+      "black and white",
+      "London",
+      "bridge",
+      "graffiti",
+      "street art",
+      "urban",
+      "industrial",
+      "photographer",
+      "walking",
+      "cinematic",
+      "documentary",
+      "infrastructure",
+      "dramatic sky",
+      "clouds",
+      "street scene",
+      "man",
+      "atmospheric"
+    ],
+    "dateAdded": "2026-12-25T16:56:47.763Z"
+  },
+  {
     "filename": "L1004096.jpg",
     "image": "/img/photos/L1004096.jpg",
     "thumbnail": "/img/thumbnails/L1004096.jpg",
