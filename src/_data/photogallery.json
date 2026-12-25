@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1030501.jpg",
+    "image": "/img/photos/L1030501.jpg",
+    "thumbnail": "/img/thumbnails/L1030501.jpg",
+    "opengraph": "/img/open-graph/L1030501.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 100,
+    "shutterSpeed": "1/1000",
+    "aperture": "f/2.2",
+    "dateTaken": "2025:04:26 16:38:10",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.390194,
+      "lon": 1.379944
+    },
+    "localized": "Thanet",
+    "country": "United Kingdom",
+    "title": "The Estuary's Grey Confessor",
+    "alt": "A young man in a grey hoodie and sweatpants stands at a waterfront railing, hands in pockets, glancing back toward the camera with a slight smile. A small boat rests on the exposed mudflat behind him, with a row of buildings visible across the water under an overcast sky. Black and white photograph.",
+    "tags": [
+      "black and white",
+      "portrait",
+      "young man",
+      "waterfront view",
+      "coastal",
+      "maritime",
+      "documentary",
+      "candid",
+      "moody",
+      "overcast sky",
+      "low tide",
+      "seaside town",
+      "urban",
+      "outdoor",
+      "cinematic"
+    ],
+    "dateAdded": "2026-12-25T21:01:58.495Z"
+  },
+  {
     "filename": "DSC01839.jpg",
     "image": "/img/photos/DSC01839.jpg",
     "thumbnail": "/img/thumbnails/DSC01839.jpg",
