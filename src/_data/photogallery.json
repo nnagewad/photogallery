@@ -1,5 +1,48 @@
 [
   {
+    "filename": "L1004096.jpg",
+    "image": "/img/photos/L1004096.jpg",
+    "thumbnail": "/img/thumbnails/L1004096.jpg",
+    "opengraph": "/img/open-graph/L1004096.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/14.0",
+    "dateTaken": "2026:12:07 11:12:13",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 51.558356,
+      "lon": -0.165503
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Ivy Oracle's Waterside Vigil",
+    "alt": "Black and white photograph taken from within a dense woodland looking toward a sunlit body of water. Dark ivy-covered trees frame a central gap through which bright light pours, creating strong silhouettes. Buildings are faintly visible through the trees to the left, suggesting an urban park setting.",
+    "tags": [
+      "black and white",
+      "bare trees",
+      "London",
+      "nature",
+      "water",
+      "silhouette",
+      "lens flare",
+      "sunlight",
+      "winter",
+      "atmospheric",
+      "moody",
+      "Parkland Walk",
+      "dark",
+      "river",
+      "chiaroscuro",
+      "Hampstead Heath"
+    ],
+    "dateAdded": "2026-12-25T16:50:17.082Z"
+  },
+  {
     "filename": "L1004179.jpg",
     "image": "/img/photos/L1004179.jpg",
     "thumbnail": "/img/thumbnails/L1004179.jpg",
