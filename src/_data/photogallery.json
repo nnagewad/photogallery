@@ -1,5 +1,53 @@
 [
   {
+    "filename": "L1004082.jpg",
+    "image": "/img/photos/L1004082.jpg",
+    "thumbnail": "/img/thumbnails/L1004082.jpg",
+    "opengraph": "/img/open-graph/L1004082.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 3200,
+    "shutterSpeed": "1/60",
+    "aperture": "f/4.5",
+    "dateTaken": "2026:12:06 14:20:07",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.507581,
+      "lon": -0.099367
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Solitary Witness of Framed Shadows",
+    "alt": "A lone figure stands in a darkened gallery doorway, viewed from outside through an open door, examining a row of black and white framed photographs on a white wall, holding a smartphone, with dramatic chiaroscuro lighting creating deep shadows.",
+    "tags": [
+      "gallery",
+      "black and white",
+      "museum visitor",
+      "silhouette",
+      "framed art",
+      "doorway",
+      "art exhibition",
+      "woman",
+      "smartphone",
+      "contemplation",
+      "chiaroscuro",
+      "dark",
+      "moody",
+      "interior",
+      "art viewing",
+      "solitude",
+      "cinematic",
+      "framed view",
+      "exhibition space",
+      "dramatic lighting",
+      "Tate Modern"
+    ],
+    "dateAdded": "2026-12-25T15:42:03.867Z"
+  },
+  {
     "filename": "L1004062.jpg",
     "image": "/img/photos/L1004062.jpg",
     "thumbnail": "/img/thumbnails/L1004062.jpg",
