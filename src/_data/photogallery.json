@@ -1,5 +1,50 @@
 [
   {
+    "filename": "DSC01691.jpg",
+    "image": "/img/photos/DSC01691.jpg",
+    "thumbnail": "/img/thumbnails/DSC01691.jpg",
+    "opengraph": "/img/open-graph/DSC01691.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 800,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2025:03:16 14:54:19",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.448416,
+      "lon": 133.993927
+    },
+    "localized": "Naoshima",
+    "country": "Japan",
+    "title": "The Concrete Passage's Silhouetted Witnesses",
+    "alt": "Two people stand in a dark concrete interior space, one looking toward a narrow vertical window that floods the room with bright exterior light, casting dramatic silhouettes against the brutalist walls.",
+    "tags": [
+      "concrete",
+      "brutalist",
+      "silhouette",
+      "dramatic lighting",
+      "indoor",
+      "doorway",
+      "chiaroscuro",
+      "contemplation",
+      "dark",
+      "visitor",
+      "narrow passage",
+      "interior",
+      "Japan",
+      "Japanese architecture",
+      "light and shadow",
+      "framed view",
+      "atmospheric",
+      "Hiroshi Sugimoto Gallery: Time Corridors"
+    ],
+    "dateAdded": "2026-12-27T21:52:29.220Z"
+  },
+  {
     "filename": "DSC01631.jpg",
     "image": "/img/photos/DSC01631.jpg",
     "thumbnail": "/img/thumbnails/DSC01631.jpg",
