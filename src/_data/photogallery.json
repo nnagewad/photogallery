@@ -1,5 +1,47 @@
 [
   {
+    "filename": "DSC01640.jpg",
+    "image": "/img/photos/DSC01640.jpg",
+    "thumbnail": "/img/thumbnails/DSC01640.jpg",
+    "opengraph": "/img/open-graph/DSC01640.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/5.6",
+    "dateTaken": "2025:03:16 12:46:20",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.447666,
+      "lon": 133.990344
+    },
+    "localized": "Naoshima",
+    "country": "Japan",
+    "title": "The Chrome Congregation's Brutal Descent",
+    "alt": "Dozens of polished chrome spheres of varying sizes are scattered across the steps of a dramatic concrete staircase in an open-air brutalist courtyard, with lush green foliage visible above the weathered concrete walls.",
+    "tags": [
+      "sculpture",
+      "installation art",
+      "concrete",
+      "brutalist",
+      "steps",
+      "metallic",
+      "reflective",
+      "spherical",
+      "outdoor",
+      "Japan",
+      "art installation",
+      "geometric",
+      "dark",
+      "dramatic lighting",
+      "contemporary art"
+    ],
+    "dateAdded": "2026-12-27T21:39:38.928Z"
+  },
+  {
     "filename": "DSC01597.jpg",
     "image": "/img/photos/DSC01597.jpg",
     "thumbnail": "/img/thumbnails/DSC01597.jpg",
