@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1001394.jpg",
+    "image": "/img/photos/L1001394.jpg",
+    "thumbnail": "/img/thumbnails/L1001394.jpg",
+    "opengraph": "/img/open-graph/L1001394.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 400,
+    "shutterSpeed": "1/60",
+    "aperture": "f/1.7",
+    "dateTaken": "2025:10:18 19:02:47",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.513758,
+      "lon": -0.129972
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Neon Peepshow Confessor",
+    "alt": "A woman with shoulder-length hair smiles gently at the camera, her face illuminated by vivid red and pink neon signs behind her, including a 'Peep Show' sign with a heart and keyhole motif, suggesting a red-light district setting at night.",
+    "tags": [
+      "woman",
+      "neon",
+      "portrait",
+      "nighttime",
+      "red",
+      "colorful",
+      "illuminated",
+      "atmospheric",
+      "cinematic",
+      "urban",
+      "smile",
+      "dark",
+      "dramatic lighting",
+      "nightlife",
+      "bokeh"
+    ],
+    "dateAdded": "2026-12-27T22:24:10.602Z"
+  },
+  {
     "filename": "L1000436.jpg",
     "image": "/img/photos/L1000436.jpg",
     "thumbnail": "/img/thumbnails/L1000436.jpg",
