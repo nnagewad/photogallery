@@ -1,5 +1,51 @@
 [
   {
+    "filename": "DSC01631.jpg",
+    "image": "/img/photos/DSC01631.jpg",
+    "thumbnail": "/img/thumbnails/DSC01631.jpg",
+    "opengraph": "/img/open-graph/DSC01631.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/9.0",
+    "dateTaken": "2025:03:16 12:06:06",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.448612,
+      "lon": 133.989086
+    },
+    "localized": "Naoshima",
+    "country": "Japan",
+    "title": "The Throat of the Earth Oracle",
+    "alt": "A narrow concrete corridor with towering brutalist walls converges toward a dark underground entrance, with a single warm light strip at its threshold and green trees visible above against an overcast sky",
+    "tags": [
+      "concrete",
+      "brutalist",
+      "Japan",
+      "Japanese architecture",
+      "corridor",
+      "narrow passage",
+      "dark",
+      "dramatic perspective",
+      "cinematic",
+      "outdoor",
+      "steps",
+      "moody",
+      "atmospheric",
+      "geometric",
+      "vertical composition",
+      "solitude",
+      "underground",
+      "tunnel",
+      "Lee Ufans Museum"
+    ],
+    "dateAdded": "2026-12-27T21:44:13.479Z"
+  },
+  {
     "filename": "DSC01640.jpg",
     "image": "/img/photos/DSC01640.jpg",
     "thumbnail": "/img/thumbnails/DSC01640.jpg",
