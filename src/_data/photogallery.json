@@ -1,5 +1,52 @@
 [
   {
+    "filename": "DSC01597.jpg",
+    "image": "/img/photos/DSC01597.jpg",
+    "thumbnail": "/img/thumbnails/DSC01597.jpg",
+    "opengraph": "/img/open-graph/DSC01597.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 4000,
+    "shutterSpeed": "1/125",
+    "aperture": "f/3.5",
+    "dateTaken": "2025:03:14 19:31:10",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.652486,
+      "lon": 135.505201
+    },
+    "localized": "Osaka",
+    "country": "Japan",
+    "title": "The Amber Sentinel's Narrow Vigil",
+    "alt": "A lone figure carrying a shopping bag walks through a narrow Japanese alleyway at dusk, silhouetted against warm street lights and a deep blue twilight sky, with power lines overhead and urban buildings flanking both sides.",
+    "tags": [
+      "Japan",
+      "nighttime",
+      "atmospheric",
+      "cinematic",
+      "urban",
+      "street scene",
+      "power lines",
+      "silhouette",
+      "pedestrian",
+      "warm lighting",
+      "moody",
+      "narrow alley",
+      "twilight",
+      "dark",
+      "solitude",
+      "bicycles",
+      "Japanese architecture",
+      "blue sky",
+      "infrastructure",
+      "documentary"
+    ],
+    "dateAdded": "2026-12-27T21:33:24.003Z"
+  },
+  {
     "filename": "DSC01574.jpg",
     "image": "/img/photos/DSC01574.jpg",
     "thumbnail": "/img/thumbnails/DSC01574.jpg",
