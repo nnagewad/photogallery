@@ -1,5 +1,52 @@
 [
   {
+    "filename": "DSC01687.jpg",
+    "image": "/img/photos/DSC01687.jpg",
+    "thumbnail": "/img/thumbnails/DSC01687.jpg",
+    "opengraph": "/img/open-graph/DSC01687.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 400,
+    "shutterSpeed": "1/2000",
+    "aperture": "f/2.8",
+    "dateTaken": "2025:03:16 14:18:11",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 34.446363,
+      "lon": 133.995644
+    },
+    "localized": "Naoshima",
+    "country": "Japan",
+    "title": "The Yellow Pumpkin's Grey Pilgrimage",
+    "alt": "Visitors gather around Yayoi Kusama's iconic yellow polka-dotted pumpkin sculpture on a wet concrete pier extending into a grey, overcast sea on Naoshima Island, Japan.",
+    "tags": [
+      "Japan",
+      "sculpture",
+      "installation art",
+      "contemporary art",
+      "art installation",
+      "outdoor",
+      "coastal",
+      "overcast sky",
+      "pier",
+      "concrete",
+      "rain",
+      "wet pavement",
+      "visitors",
+      "documentary",
+      "cinematic",
+      "maritime",
+      "Naoshima",
+      "Yayoi Kusama",
+      "yellow",
+      "pilgrimage"
+    ],
+    "dateAdded": "2026-12-27T21:55:31.083Z"
+  },
+  {
     "filename": "DSC01691.jpg",
     "image": "/img/photos/DSC01691.jpg",
     "thumbnail": "/img/thumbnails/DSC01691.jpg",
