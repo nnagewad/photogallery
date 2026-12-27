@@ -1,5 +1,47 @@
 [
   {
+    "filename": "DSC01574.jpg",
+    "image": "/img/photos/DSC01574.jpg",
+    "thumbnail": "/img/thumbnails/DSC01574.jpg",
+    "opengraph": "/img/open-graph/DSC01574.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 250,
+    "shutterSpeed": "1/200",
+    "aperture": "f/16.0",
+    "dateTaken": "2025:03:14 14:18:39",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.667086,
+      "lon": 135.497059
+    },
+    "localized": "Osaka",
+    "country": "Japan",
+    "title": "The Hanshin Overpass Oracle",
+    "alt": "Low-angle black and white photograph looking up at layered elevated expressway structures in Osaka, Japan, with Japanese highway signage indicating Route 15 of the Hanshin Expressway, directions toward Sakai and the Loop line, and a street lamp rising beside the concrete underside of the overpass against a pale sky.",
+    "tags": [
+      "Japan",
+      "Osaka",
+      "infrastructure",
+      "low angle",
+      "black and white",
+      "urban",
+      "concrete",
+      "industrial",
+      "Japanese typography",
+      "dramatic perspective",
+      "bridge",
+      "overpass",
+      "geometric",
+      "vertical composition",
+      "traffic sign"
+    ],
+    "dateAdded": "2026-12-27T21:14:55.817Z"
+  },
+  {
     "filename": "DSC01579.jpg",
     "image": "/img/photos/DSC01579.jpg",
     "thumbnail": "/img/thumbnails/DSC01579.jpg",
