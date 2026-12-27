@@ -1,5 +1,42 @@
 [
   {
+    "filename": "L1000436.jpg",
+    "image": "/img/photos/L1000436.jpg",
+    "thumbnail": "/img/thumbnails/L1000436.jpg",
+    "opengraph": "/img/open-graph/L1000436.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 100,
+    "shutterSpeed": "1/500",
+    "aperture": "f/1.7",
+    "dateTaken": "2025:05:31 16:50:00",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 43.257256,
+      "lon": -79.867642
+    },
+    "localized": "Hamilton",
+    "country": "Canada",
+    "title": "The Hedge Confessor's Monochrome Vigil",
+    "alt": "Black and white portrait of a bearded man with thick-framed glasses and a spiky mohawk-style haircut, wearing a dark jacket over a white shirt, gazing pensively to the left against a backdrop of dense, neatly trimmed hedgerow",
+    "tags": [
+      "black and white",
+      "portrait",
+      "beard",
+      "glasses",
+      "outdoor",
+      "introspective",
+      "depth of field",
+      "atmospheric",
+      "moody",
+      "cinematic"
+    ],
+    "dateAdded": "2026-12-27T22:20:58.742Z"
+  },
+  {
     "filename": "L1000179.jpg",
     "image": "/img/photos/L1000179.jpg",
     "thumbnail": "/img/thumbnails/L1000179.jpg",
