@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1000179.jpg",
+    "image": "/img/photos/L1000179.jpg",
+    "thumbnail": "/img/thumbnails/L1000179.jpg",
+    "opengraph": "/img/open-graph/L1000179.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 100,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.7",
+    "dateTaken": "2025:05:23 16:35:18",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 43.659483,
+      "lon": -79.437764
+    },
+    "localized": "Toronto",
+    "country": "Canada",
+    "title": "The Snapback Dreamer's Upward Reverie",
+    "alt": "Black and white portrait of a man with round glasses and a black snapback cap, smiling and gazing upward, seated in an outdoor venue with exposed beams and string lights in the background.",
+    "tags": [
+      "black and white",
+      "portrait",
+      "glasses",
+      "baseball cap",
+      "beard",
+      "outdoor",
+      "string lights",
+      "bokeh",
+      "contemplation",
+      "candid",
+      "smile",
+      "depth of field",
+      "atmospheric",
+      "documentary",
+      "introspective"
+    ],
+    "dateAdded": "2026-12-27T22:15:07.464Z"
+  },
+  {
     "filename": "DSC01872.jpg",
     "image": "/img/photos/DSC01872.jpg",
     "thumbnail": "/img/thumbnails/DSC01872.jpg",
