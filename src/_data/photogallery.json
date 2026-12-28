@@ -1,5 +1,48 @@
 [
   {
+    "filename": "L1001702.jpg",
+    "image": "/img/photos/L1001702.jpg",
+    "thumbnail": "/img/thumbnails/L1001702.jpg",
+    "opengraph": "/img/open-graph/L1001702.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 800,
+    "shutterSpeed": "1/60",
+    "aperture": "f/16.0",
+    "dateTaken": "2025:11:08 16:49:31",
+    "dimensions": {
+      "width": 2048,
+      "height": 1363
+    },
+    "gps": {
+      "lat": 48.847222,
+      "lon": 2.338367
+    },
+    "localized": "Paris",
+    "country": "France",
+    "title": "The Autumn Senate's Amber Congregation",
+    "alt": "Visitors gather in the gravel courtyard of the Luxembourg Palace in Paris during a golden autumn evening, with the Eiffel Tower faintly visible through fiery orange trees, yellow chrysanthemum planters lining the terrace, and warm sunset light bathing the grand French classical façade.",
+    "tags": [
+      "Paris",
+      "autumn",
+      "golden hour",
+      "historic architecture",
+      "outdoor",
+      "public space",
+      "French",
+      "classical architecture",
+      "people walking",
+      "trees",
+      "clouds",
+      "urban",
+      "candid",
+      "cinematic",
+      "sunset",
+      "Jardin du Luxembourg"
+    ],
+    "dateAdded": "2026-12-28T18:44:44.772Z"
+  },
+  {
     "filename": "L1001539.jpg",
     "image": "/img/photos/L1001539.jpg",
     "thumbnail": "/img/thumbnails/L1001539.jpg",
