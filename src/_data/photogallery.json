@@ -1,5 +1,53 @@
 [
   {
+    "filename": "DSC06387-Enhanced-NR.jpg",
+    "image": "/img/photos/DSC06387-Enhanced-NR.jpg",
+    "thumbnail": "/img/thumbnails/DSC06387-Enhanced-NR.jpg",
+    "opengraph": "/img/open-graph/DSC06387-Enhanced-NR.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 6400,
+    "shutterSpeed": "1/320",
+    "aperture": "f/1.8",
+    "dateTaken": "2023:08:22 21:00:15",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 55.668611,
+      "lon": 12.559722
+    },
+    "localized": "Copenhagen",
+    "country": "Denmark",
+    "title": "The Dusk Sentinel's Amber Gaze",
+    "alt": "A bearded middle-aged man wearing a dark baseball cap and olive jacket looks directly into the camera with a subtle, knowing expression. He is photographed at dusk in an outdoor urban setting, lit dramatically by warm amber and red neon light from surrounding buildings and street lamps, with a bokeh background of glowing lights and a deep blue twilight sky.",
+    "tags": [
+      "portrait",
+      "man",
+      "beard",
+      "baseball cap",
+      "bokeh",
+      "nighttime",
+      "dramatic lighting",
+      "warm lighting",
+      "neon",
+      "twilight",
+      "outdoor",
+      "urban",
+      "moody",
+      "cinematic",
+      "depth of field",
+      "atmospheric",
+      "chiaroscuro",
+      "candid",
+      "introspective",
+      "dark",
+      "Warpigs Brewpub"
+    ],
+    "dateAdded": "2026-12-28T22:48:29.952Z"
+  },
+  {
     "filename": "DSC05755.jpg",
     "image": "/img/photos/DSC05755.jpg",
     "thumbnail": "/img/thumbnails/DSC05755.jpg",
