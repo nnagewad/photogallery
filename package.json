@@ -27,9 +27,9 @@
   "homepage": "https://github.com/nnagewad/photogallery#readme",
   "type": "module",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.1.1",
-    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "dotenv": "^18.0.10",
     "exifreader": "^4.58.0",
     "luxon": "^3.7.2"
@@ -40,7 +40,7 @@
     "html-minifier-terser": "^7.2.0",
     "netlify-plugin-cache": "^1.0.3",
     "pagefind": "^1.6.0",
-    "sass": "^2.2.0",
+    "sass": "^2.3.0",
     "terser": "^5.51.4"
   }
 }
