@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC06967.jpg",
+    "image": "/img/photos/DSC06967.jpg",
+    "thumbnail": "/img/thumbnails/DSC06967.jpg",
+    "opengraph": "/img/open-graph/DSC06967.jpg",
+    "camera": "ILCE-6000",
+    "lens": "----",
+    "iso": 400,
+    "shutterSpeed": "1/160",
+    "aperture": null,
+    "dateTaken": "2023:11:18 14:53:00",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 51.536288,
+      "lon": -0.061752
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Market Glance's Monochrome Reverie",
+    "alt": "A black and white portrait of a young woman looking back over her shoulder at an outdoor market, with blurred figures and a canopy tent in the background.",
+    "tags": [
+      "woman",
+      "portrait",
+      "black and white",
+      "candid",
+      "outdoor market",
+      "bokeh",
+      "depth of field",
+      "introspective",
+      "market",
+      "atmospheric",
+      "cinematic",
+      "shallow focus",
+      "street scene",
+      "documentary",
+      "urban",
+      "Broadway Market"
+    ],
+    "dateAdded": "2026-12-28T23:07:56.918Z"
+  },
+  {
     "filename": "DSC06784-Enhanced-NR.jpg",
     "image": "/img/photos/DSC06784-Enhanced-NR.jpg",
     "thumbnail": "/img/thumbnails/DSC06784-Enhanced-NR.jpg",
