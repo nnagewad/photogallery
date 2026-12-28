@@ -1,5 +1,51 @@
 [
   {
+    "filename": "L1001539.jpg",
+    "image": "/img/photos/L1001539.jpg",
+    "thumbnail": "/img/thumbnails/L1001539.jpg",
+    "opengraph": "/img/open-graph/L1001539.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 200,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.7",
+    "dateTaken": "2025:10:25 15:12:09",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 52.528412,
+      "lon": 13.372503
+    },
+    "localized": "Berlin",
+    "country": "Germany",
+    "title": "The Neon Automat's Quiet Devotees",
+    "alt": "Two people lean over a windowsill in a dimly lit pink-walled lobby, beside a glowing 'Photoautomat' photo booth with a blue curtain, in what appears to be a German public building.",
+    "tags": [
+      "photo booth",
+      "neon",
+      "interior",
+      "atmospheric",
+      "dim lighting",
+      "candid",
+      "documentary",
+      "visitors",
+      "nostalgia",
+      "retro technology",
+      "warm lighting",
+      "moody",
+      "couple",
+      "German",
+      "urban",
+      "indoor",
+      "illuminated",
+      "contemplation",
+      "Hamburger Bahnhof"
+    ],
+    "dateAdded": "2026-12-28T18:29:42.547Z"
+  },
+  {
     "filename": "L1000452.jpg",
     "image": "/img/photos/L1000452.jpg",
     "thumbnail": "/img/thumbnails/L1000452.jpg",
