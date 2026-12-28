@@ -1,5 +1,49 @@
 [
   {
+    "filename": "DSC01755.jpg",
+    "image": "/img/photos/DSC01755.jpg",
+    "thumbnail": "/img/thumbnails/DSC01755.jpg",
+    "opengraph": "/img/open-graph/DSC01755.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 100,
+    "shutterSpeed": "1/2500",
+    "aperture": "f/1.8",
+    "dateTaken": "2025:03:20 15:45:35",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 35.696247,
+      "lon": 139.570421
+    },
+    "localized": "Mitaka",
+    "country": "Japan",
+    "title": "The Iron Colossus's Upward Supplication",
+    "alt": "A dramatic low-angle black and white photograph looking up at a large metal sculptural figure with riveted armored panels, clawed hands, and horned details, silhouetted against a pale grey sky with a single small cloud above.",
+    "tags": [
+      "sculpture",
+      "black and white",
+      "low angle",
+      "silhouette",
+      "dramatic perspective",
+      "metallic",
+      "sky",
+      "clouds",
+      "outdoor",
+      "industrial",
+      "abstract",
+      "geometric",
+      "monumental art",
+      "contemporary art",
+      "structural",
+      "Studio Ghibli Museum",
+      "Castle in the Sky"
+    ],
+    "dateAdded": "2026-12-28T22:03:08.176Z"
+  },
+  {
     "filename": "L1001702.jpg",
     "image": "/img/photos/L1001702.jpg",
     "thumbnail": "/img/thumbnails/L1001702.jpg",
