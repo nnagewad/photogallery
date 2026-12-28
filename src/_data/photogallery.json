@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC06485.jpg",
+    "image": "/img/photos/DSC06485.jpg",
+    "thumbnail": "/img/thumbnails/DSC06485.jpg",
+    "opengraph": "/img/open-graph/DSC06485.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 100,
+    "shutterSpeed": "1/4000",
+    "aperture": "f/2.8",
+    "dateTaken": "2023:08:24 12:10:53",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 55.969555,
+      "lon": 12.542805
+    },
+    "localized": "Humlebæk",
+    "country": "Denmark",
+    "title": "The Nordic Meridian's Rusted Proclamation",
+    "alt": "A low-angle shot of a large retro neon sign reading 'SCANDINAVIAN PAIN' mounted on the rooftop edge of a flat-roofed building with rusted cladding, set against a vivid deep blue sky with scattered white clouds.",
+    "tags": [
+      "neon",
+      "rooftop",
+      "low angle",
+      "blue sky",
+      "clouds",
+      "retro",
+      "signage",
+      "urban",
+      "industrial",
+      "weathered",
+      "dramatic perspective",
+      "outdoor",
+      "cinematic",
+      "geometric composition",
+      "illuminated",
+      "Louisiana Museum of Modern Art"
+    ],
+    "dateAdded": "2026-12-28T22:53:44.874Z"
+  },
+  {
     "filename": "DSC06387-Enhanced-NR.jpg",
     "image": "/img/photos/DSC06387-Enhanced-NR.jpg",
     "thumbnail": "/img/thumbnails/DSC06387-Enhanced-NR.jpg",
