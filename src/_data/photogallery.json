@@ -1,5 +1,53 @@
 [
   {
+    "filename": "DSC05521.jpg",
+    "image": "/img/photos/DSC05521.jpg",
+    "thumbnail": "/img/thumbnails/DSC05521.jpg",
+    "opengraph": "/img/open-graph/DSC05521.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 400,
+    "shutterSpeed": "1/800",
+    "aperture": "f/1.8",
+    "dateTaken": "2023:05:11 14:12:40",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 40.415081,
+      "lon": -3.6820019999999998
+    },
+    "localized": "Madrid",
+    "country": "Spain",
+    "title": "The White Plinth's Monochrome Pilgrims",
+    "alt": "Black and white photograph of museum visitors in a large contemporary gallery space. In the foreground, a man in a plaid shirt stands contemplatively while a woman in a plaid skirt sits on a white bench beside an older man in a cap reading something. Three large abstract paintings hang on the white walls in the background, with additional visitors scattered throughout the space.",
+    "tags": [
+      "black and white",
+      "museum",
+      "gallery",
+      "contemporary art",
+      "visitors",
+      "contemplation",
+      "exhibition space",
+      "candid",
+      "white walls",
+      "abstract art",
+      "art viewing",
+      "documentary",
+      "interior",
+      "solitude",
+      "depth of field",
+      "woman",
+      "man",
+      "cinematic",
+      "framed art",
+      "cultural institution",
+      "Palacio de Velázquez"
+    ],
+    "dateAdded": "2026-12-28T22:23:58.317Z"
+  },
+  {
     "filename": "DSC01755.jpg",
     "image": "/img/photos/DSC01755.jpg",
     "thumbnail": "/img/thumbnails/DSC01755.jpg",
