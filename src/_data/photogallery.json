@@ -1,5 +1,52 @@
 [
   {
+    "filename": "DSC05650.jpg",
+    "image": "/img/photos/DSC05650.jpg",
+    "thumbnail": "/img/thumbnails/DSC05650.jpg",
+    "opengraph": "/img/open-graph/DSC05650.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 800,
+    "shutterSpeed": "1/400",
+    "aperture": "f/1.8",
+    "dateTaken": "2023:05:13 19:49:20",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 41.403541,
+      "lon": 2.174271
+    },
+    "localized": "Barcelona",
+    "country": "Spain",
+    "title": "The Amber Gospel of Layered Fire",
+    "alt": "Interior view of the Sagrada Família's stained glass windows glowing in warm amber, red, and orange tones, arranged in multiple tiers across the stone facade, with circular and arched window forms creating a dense, luminous pattern against dark walls.",
+    "tags": [
+      "stained glass",
+      "interior architecture",
+      "colorful",
+      "warm lighting",
+      "geometric",
+      "layered",
+      "Barcelona",
+      "Sagrada Família",
+      "Antoni Gaudí",
+      "religious architecture",
+      "cathedral",
+      "illuminated",
+      "orange",
+      "red",
+      "dramatic lighting",
+      "ornate architecture",
+      "symmetry",
+      "vertical composition",
+      "historic architecture",
+      "interior"
+    ],
+    "dateAdded": "2026-12-28T22:30:33.725Z"
+  },
+  {
     "filename": "DSC05521.jpg",
     "image": "/img/photos/DSC05521.jpg",
     "thumbnail": "/img/thumbnails/DSC05521.jpg",
