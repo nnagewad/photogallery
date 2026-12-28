@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC05755.jpg",
+    "image": "/img/photos/DSC05755.jpg",
+    "thumbnail": "/img/thumbnails/DSC05755.jpg",
+    "opengraph": "/img/open-graph/DSC05755.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 100,
+    "shutterSpeed": "1/4000",
+    "aperture": "f/3.5",
+    "dateTaken": "2023:05:14 16:52:15",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 41.371306,
+      "lon": 2.149567
+    },
+    "localized": "Barcelona",
+    "country": "Spain",
+    "title": "The Rail Prophet's Marble Ascent",
+    "alt": "A man viewed from behind climbs wide concrete steps, gripping a sleek metal handrail, his shadow cast dramatically against a large tiled stone wall in black and white.",
+    "tags": [
+      "staircase",
+      "steps",
+      "silhouette",
+      "black and white",
+      "concrete",
+      "handrails",
+      "geometric",
+      "dramatic shadows",
+      "cinematic",
+      "ascending",
+      "urban",
+      "man",
+      "light and shadow",
+      "minimalist",
+      "geometric composition",
+      "CaixaForum Barcelona"
+    ],
+    "dateAdded": "2026-12-28T22:37:14.305Z"
+  },
+  {
     "filename": "DSC05650.jpg",
     "image": "/img/photos/DSC05650.jpg",
     "thumbnail": "/img/thumbnails/DSC05650.jpg",
