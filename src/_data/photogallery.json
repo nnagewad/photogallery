@@ -1,5 +1,47 @@
 [
   {
+    "filename": "DSC08586.jpg",
+    "image": "/img/photos/DSC08586.jpg",
+    "thumbnail": "/img/thumbnails/DSC08586.jpg",
+    "opengraph": "/img/open-graph/DSC08586.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 640,
+    "shutterSpeed": "1/125",
+    "aperture": "f/5.6",
+    "dateTaken": "2024:07:13 13:31:46",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 53.598056,
+      "lon": -6.662419
+    },
+    "localized": "County Meath",
+    "country": "Ireland",
+    "title": "The Brass Covenant of the Reflected Groom",
+    "alt": "A young man in a dark suit adjusts his collar while standing before a round gold-framed mirror mounted on a grey wall, his focused reflection visible in the glass alongside a window behind him.",
+    "tags": [
+      "young man",
+      "reflection",
+      "mirror",
+      "interior",
+      "dark",
+      "cinematic",
+      "moody",
+      "suit",
+      "wedding",
+      "preparation",
+      "chiaroscuro",
+      "intimate atmosphere",
+      "window",
+      "dramatic lighting",
+      "getting ready"
+    ],
+    "dateAdded": "2026-12-30T03:30:30.114Z"
+  },
+  {
     "filename": "DSC07730.jpg",
     "image": "/img/photos/DSC07730.jpg",
     "thumbnail": "/img/thumbnails/DSC07730.jpg",
