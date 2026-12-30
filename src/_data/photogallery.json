@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1000568.jpg",
+    "image": "/img/photos/L1000568.jpg",
+    "thumbnail": "/img/thumbnails/L1000568.jpg",
+    "opengraph": "/img/open-graph/L1000568.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 800,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.7",
+    "dateTaken": "2025:06:27 16:05:03",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.331529,
+      "lon": 1.412865
+    },
+    "localized": "Thanet",
+    "country": "United Kingdom",
+    "title": "The Crimson Vigil's Darkened Chamber",
+    "alt": "A silhouetted figure with long hair in a darkened room, facing heavy red curtains partially drawn across a window that casts a bright vertical slash of light. Above, an unlit black chandelier with globe bulbs hangs from an ornate ceiling medallion.",
+    "tags": [
+      "silhouette",
+      "interior",
+      "window",
+      "dramatic lighting",
+      "moody",
+      "dark",
+      "cinematic",
+      "red",
+      "chandelier",
+      "atmospheric",
+      "chiaroscuro",
+      "curtains",
+      "woman",
+      "introspective",
+      "noir"
+    ],
+    "dateAdded": "2026-12-30T04:05:24.324Z"
+  },
+  {
     "filename": "DSC09465.jpg",
     "image": "/img/photos/DSC09465.jpg",
     "thumbnail": "/img/thumbnails/DSC09465.jpg",
