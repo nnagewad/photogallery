@@ -1,5 +1,49 @@
 [
   {
+    "filename": "DSC09465.jpg",
+    "image": "/img/photos/DSC09465.jpg",
+    "thumbnail": "/img/thumbnails/DSC09465.jpg",
+    "opengraph": "/img/open-graph/DSC09465.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 2000,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2024:09:28 20:50:38",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 55.954897,
+      "lon": -3.110716
+    },
+    "localized": "City of Edinburgh",
+    "country": "United Kingdom",
+    "title": "The Murmur Before the Turning Point",
+    "alt": "A black and white profile portrait of a person with tousled hair, shot in low light against a blurred background of bokeh lights, possibly in a bar or pub setting. Their face is partially lit, capturing a contemplative or quietly amused expression.",
+    "tags": [
+      "black and white",
+      "portrait",
+      "profile",
+      "bokeh",
+      "dark",
+      "moody",
+      "noir",
+      "bar",
+      "chiaroscuro",
+      "candid",
+      "atmospheric",
+      "cinematic",
+      "dramatic lighting",
+      "shallow focus",
+      "introspective",
+      "man",
+      "nightlife"
+    ],
+    "dateAdded": "2026-12-30T03:57:03.561Z"
+  },
+  {
     "filename": "DSC09155.jpg",
     "image": "/img/photos/DSC09155.jpg",
     "thumbnail": "/img/thumbnails/DSC09155.jpg",
