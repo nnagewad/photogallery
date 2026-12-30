@@ -31,7 +31,7 @@
     "@11ty/eleventy-img": "^7.1.1",
     "@11ty/eleventy-plugin-rss": "^4.0.1",
     "dotenv": "^18.0.10",
-    "exifreader": "^4.58.0",
+    "exifreader": "^4.59.0",
     "luxon": "^3.7.2"
   },
   "devDependencies": {
