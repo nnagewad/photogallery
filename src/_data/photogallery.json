@@ -1,5 +1,49 @@
 [
   {
+    "filename": "DSC08315.jpg",
+    "image": "/img/photos/DSC08315.jpg",
+    "thumbnail": "/img/thumbnails/DSC08315.jpg",
+    "opengraph": "/img/open-graph/DSC08315.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 3200,
+    "shutterSpeed": "1/20",
+    "aperture": "f/1.8",
+    "dateTaken": "2024:06:30 15:43:09",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 51.507582,
+      "lon": -0.099367
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Triangular Covenant of Two Silhouettes",
+    "alt": "Two figures stand in near-total darkness, their silhouettes facing each other against a dramatic triangular shaft of cool blue-white light that cuts diagonally across the background, illuminating a textured surface behind them.",
+    "tags": [
+      "silhouette",
+      "dark",
+      "dramatic lighting",
+      "cinematic",
+      "chiaroscuro",
+      "light and shadow",
+      "atmospheric",
+      "geometric",
+      "two figures",
+      "moody",
+      "conversation",
+      "noir",
+      "minimalist",
+      "blue light",
+      "intimate atmosphere",
+      "Tate Modern",
+      "Anthony McCall"
+    ],
+    "dateAdded": "2026-12-30T03:38:04.698Z"
+  },
+  {
     "filename": "DSC08586.jpg",
     "image": "/img/photos/DSC08586.jpg",
     "thumbnail": "/img/thumbnails/DSC08586.jpg",
