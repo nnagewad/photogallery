@@ -37,7 +37,7 @@
   "devDependencies": {
     "clean-css": "^5.3.3",
     "concurrently": "^10.1.0",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "netlify-plugin-cache": "^1.0.3",
     "pagefind": "^1.6.0",
     "sass": "^2.3.0",
