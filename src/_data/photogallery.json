@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC04992.jpg",
+    "image": "/img/photos/DSC04992.jpg",
+    "thumbnail": "/img/thumbnails/DSC04992.jpg",
+    "opengraph": "/img/open-graph/DSC04992.jpg",
+    "camera": "ILCE-6000",
+    "lens": "----",
+    "iso": 400,
+    "shutterSpeed": "1/400",
+    "aperture": null,
+    "dateTaken": "2023:02:26 15:27:39",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 51.422114,
+      "lon": -0.070961
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Withered Field's Reluctant Prophet",
+    "alt": "A person seen from behind wearing a black puffer jacket, standing before a blurred background of dark bare branches and patches of green grass in dim, moody outdoor light.",
+    "tags": [
+      "man",
+      "outdoor",
+      "puffer jacket",
+      "moody",
+      "dark",
+      "bokeh",
+      "depth of field",
+      "atmospheric",
+      "cinematic",
+      "introspective",
+      "solitude",
+      "winter",
+      "bare trees",
+      "nature",
+      "contemplation",
+      "Crystal Palace Park"
+    ],
+    "dateAdded": "2026-12-31T00:40:29.982Z"
+  },
+  {
     "filename": "L1000568.jpg",
     "image": "/img/photos/L1000568.jpg",
     "thumbnail": "/img/thumbnails/L1000568.jpg",
