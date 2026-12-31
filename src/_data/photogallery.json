@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC05377.jpg",
+    "image": "/img/photos/DSC05377.jpg",
+    "thumbnail": "/img/thumbnails/DSC05377.jpg",
+    "opengraph": "/img/open-graph/DSC05377.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 4000,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2023:04:20 21:33:13",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 53.482805,
+      "lon": -2.234656
+    },
+    "localized": "Manchester",
+    "country": "United Kingdom",
+    "title": "The Quiet Confession",
+    "alt": "A young woman with curly dark hair and hoop earrings smiles warmly at the camera in a dimly lit interior setting, captured in black and white with shallow depth of field and soft bokeh background lighting.",
+    "tags": [
+      "woman",
+      "portrait",
+      "black and white",
+      "curly hair",
+      "smile",
+      "shallow focus",
+      "bokeh",
+      "intimate atmosphere",
+      "nightlife",
+      "candid",
+      "noir",
+      "warm lighting",
+      "young adults",
+      "hoop earring",
+      "genuine emotion",
+      "SOUP"
+    ],
+    "dateAdded": "2026-12-31T00:45:09.632Z"
+  },
+  {
     "filename": "DSC04992.jpg",
     "image": "/img/photos/DSC04992.jpg",
     "thumbnail": "/img/thumbnails/DSC04992.jpg",
