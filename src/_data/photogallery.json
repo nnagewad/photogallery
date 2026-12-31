@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC02946.jpg",
+    "image": "/img/photos/DSC02946.jpg",
+    "thumbnail": "/img/thumbnails/DSC02946.jpg",
+    "opengraph": "/img/open-graph/DSC02946.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 100,
+    "shutterSpeed": "1/13",
+    "aperture": "f/1.8",
+    "dateTaken": "2022:03:12 18:19:38",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 51.520466,
+      "lon": -0.10146000000000001
+    },
+    "localized": "London",
+    "country": "United Kingdom",
+    "title": "The Specter of the Burning Service",
+    "alt": "A black and white motion-blurred photograph of a chef in an apron working rapidly in a professional kitchen, surrounded by commercial ovens, stacked containers, and a stand mixer, shot through a narrow gap suggesting surveillance or voyeurism.",
+    "tags": [
+      "black and white",
+      "kitchen",
+      "chef",
+      "motion blur",
+      "apron",
+      "restaurant",
+      "professional kitchen",
+      "cinematic",
+      "moody",
+      "atmospheric",
+      "industrial",
+      "food service",
+      "blur",
+      "worker",
+      "dark",
+      "St. JOHN Restaurant"
+    ],
+    "dateAdded": "2026-12-31T02:04:18.291Z"
+  },
+  {
     "filename": "DSC07048-Enhanced-NR.jpg",
     "image": "/img/photos/DSC07048-Enhanced-NR.jpg",
     "thumbnail": "/img/thumbnails/DSC07048-Enhanced-NR.jpg",
