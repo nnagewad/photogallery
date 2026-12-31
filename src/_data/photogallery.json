@@ -1,5 +1,54 @@
 [
   {
+    "filename": "DSC05854.jpg",
+    "image": "/img/photos/DSC05854.jpg",
+    "thumbnail": "/img/thumbnails/DSC05854.jpg",
+    "opengraph": "/img/open-graph/DSC05854.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 400,
+    "shutterSpeed": "1/125",
+    "aperture": "f/1.8",
+    "dateTaken": "2023:05:17 13:10:20",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 43.268687,
+      "lon": -2.934001
+    },
+    "localized": "Bilbao",
+    "country": "Spain",
+    "title": "The Steel Serpent's Diminished Witnesses",
+    "alt": "Black and white elevated view of a vast museum gallery containing massive curved Cor-Ten steel sculptures forming a serpentine maze-like installation, with two small visitors dwarfed by the monumental artwork, shot from above to emphasize the dramatic scale contrast between human and sculpture.",
+    "tags": [
+      "black and white",
+      "museum",
+      "sculpture",
+      "installation art",
+      "interior",
+      "monumental art",
+      "contemporary art",
+      "geometric",
+      "abstract",
+      "industrial",
+      "two figures",
+      "human scale",
+      "dramatic perspective",
+      "overhead photography",
+      "cinematic",
+      "minimalist",
+      "atrium",
+      "exhibition space",
+      "curved structure",
+      "visitors",
+      "Guggenheim Museum Bilbao",
+      "Richard Serra"
+    ],
+    "dateAdded": "2026-12-31T01:21:44.892Z"
+  },
+  {
     "filename": "DSC05683.jpg",
     "image": "/img/photos/DSC05683.jpg",
     "thumbnail": "/img/thumbnails/DSC05683.jpg",
