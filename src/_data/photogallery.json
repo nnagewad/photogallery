@@ -1,5 +1,52 @@
 [
   {
+    "filename": "DSC05887.jpg",
+    "image": "/img/photos/DSC05887.jpg",
+    "thumbnail": "/img/thumbnails/DSC05887.jpg",
+    "opengraph": "/img/open-graph/DSC05887.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 100,
+    "shutterSpeed": "1/800",
+    "aperture": "f/5.6",
+    "dateTaken": "2023:05:18 13:19:29",
+    "dimensions": {
+      "width": 2048,
+      "height": 1365
+    },
+    "gps": {
+      "lat": 43.328175,
+      "lon": -1.971544
+    },
+    "localized": "San Sebastián",
+    "country": "Spain",
+    "title": "The Basque Oracle's Seaside Vigil",
+    "alt": "A young man sits alone on a stone seawall, gazing out toward the Bay of Biscay, with a lush green hill topped by a statue visible in the background, likely Monte Urgull in San Sebastián, Spain, under a partly cloudy blue sky.",
+    "tags": [
+      "coastal",
+      "solitude",
+      "contemplation",
+      "young man",
+      "seascape",
+      "outdoor",
+      "man",
+      "horizon",
+      "Mediterranean",
+      "cinematic",
+      "landscape",
+      "sky",
+      "waves",
+      "water",
+      "stone",
+      "introspective",
+      "urban",
+      "monument",
+      "seaside town",
+      "bokeh"
+    ],
+    "dateAdded": "2026-12-31T01:28:25.067Z"
+  },
+  {
     "filename": "DSC05854.jpg",
     "image": "/img/photos/DSC05854.jpg",
     "thumbnail": "/img/thumbnails/DSC05854.jpg",
