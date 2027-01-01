@@ -1,5 +1,48 @@
 [
   {
+    "filename": "DSC01313.jpg",
+    "image": "/img/photos/DSC01313.jpg",
+    "thumbnail": "/img/thumbnails/DSC01313.jpg",
+    "opengraph": "/img/open-graph/DSC01313.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 800,
+    "shutterSpeed": "1/400",
+    "aperture": "f/1.8",
+    "dateTaken": "2025:03:10 15:46:59",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 34.693364,
+      "lon": 135.495593
+    },
+    "localized": "Osaka",
+    "country": "Japan",
+    "title": "The Pour-Over Prophet's Steam Covenant",
+    "alt": "A barista with voluminous curly hair dressed in black pours hot water from a kettle into multiple pour-over coffee drippers arranged on a wooden counter, with steam rising and glass carafes collecting the brew below.",
+    "tags": [
+      "barista",
+      "coffee shop",
+      "Japan",
+      "pour-over",
+      "steam",
+      "concentration",
+      "curly hair",
+      "warm lighting",
+      "professional",
+      "cinematic",
+      "bokeh",
+      "interior",
+      "ritual",
+      "black shirt",
+      "atmospheric",
+      "Glitch Coffee"
+    ],
+    "dateAdded": "2027-01-01T02:00:33.950Z"
+  },
+  {
     "filename": "DSC01050.jpg",
     "image": "/img/photos/DSC01050.jpg",
     "thumbnail": "/img/thumbnails/DSC01050.jpg",
