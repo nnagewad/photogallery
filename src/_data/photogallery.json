@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004354.jpg",
+    "image": "/img/photos/L1004354.jpg",
+    "thumbnail": "/img/thumbnails/L1004354.jpg",
+    "opengraph": "/img/open-graph/L1004354.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 100,
+    "shutterSpeed": "1/125",
+    "aperture": "f/3.5",
+    "dateTaken": "2026:12:31 16:46:43",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 43.539837,
+      "lon": -79.593325
+    },
+    "localized": "Mississauga",
+    "country": "Canada",
+    "title": "The Shore Confessor's Rose Meridian",
+    "alt": "A white swan stands at the rocky shoreline at dusk, its neck curved gracefully as it gazes toward a calm lake reflecting a soft pink and orange sunset sky, with industrial silhouettes visible on the distant horizon.",
+    "tags": [
+      "swan",
+      "bird",
+      "sunset",
+      "lake",
+      "shoreline",
+      "water",
+      "twilight",
+      "atmospheric",
+      "wildlife",
+      "solitude",
+      "coastal",
+      "horizon",
+      "seascape",
+      "sky",
+      "tranquil"
+    ],
+    "dateAdded": "2027-01-01T02:22:56.294Z"
+  },
+  {
     "filename": "DSC01765.jpg",
     "image": "/img/photos/DSC01765.jpg",
     "thumbnail": "/img/thumbnails/DSC01765.jpg",
