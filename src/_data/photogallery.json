@@ -1,5 +1,47 @@
 [
   {
+    "filename": "L1004240.jpg",
+    "image": "/img/photos/L1004240.jpg",
+    "thumbnail": "/img/thumbnails/L1004240.jpg",
+    "opengraph": "/img/open-graph/L1004240.jpg",
+    "camera": "LEICA Q3",
+    "lens": "SUMMILUX 1:1.7/28 ASPH.",
+    "iso": 50,
+    "shutterSpeed": "1/125",
+    "aperture": "f/10.0",
+    "dateTaken": "2026:12:30 08:53:16",
+    "dimensions": {
+      "width": 1363,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 43.636533,
+      "lon": -79.396811
+    },
+    "localized": "Toronto",
+    "country": "Canada",
+    "title": "The Grain Colossus at Dusk's Edge",
+    "alt": "A massive industrial grain elevator complex rises in near-silhouette along a calm waterfront at dusk. The tall concrete silos and rectangular tower catch fading light on one face, while bare trees and a waterside promenade stretch into the distance. A deep blue sky with wispy clouds dominates the upper frame, and the dark water mirrors the muted golden reflection of the building's illuminated facade.",
+    "tags": [
+      "industrial",
+      "silhouette",
+      "waterfront view",
+      "concrete",
+      "brutalist",
+      "twilight",
+      "dramatic sky",
+      "water",
+      "reflection",
+      "bare trees",
+      "urban",
+      "cinematic",
+      "shoreline",
+      "sky",
+      "Canada"
+    ],
+    "dateAdded": "2027-01-01T02:35:30.092Z"
+  },
+  {
     "filename": "L1004354.jpg",
     "image": "/img/photos/L1004354.jpg",
     "thumbnail": "/img/thumbnails/L1004354.jpg",
