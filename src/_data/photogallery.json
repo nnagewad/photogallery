@@ -1,5 +1,49 @@
 [
   {
+    "filename": "DSC01050.jpg",
+    "image": "/img/photos/DSC01050.jpg",
+    "thumbnail": "/img/thumbnails/DSC01050.jpg",
+    "opengraph": "/img/open-graph/DSC01050.jpg",
+    "camera": "ILCE-6000",
+    "lens": "E 35mm F1.8 OSS",
+    "iso": 5000,
+    "shutterSpeed": "1/40",
+    "aperture": "f/1.8",
+    "dateTaken": "2025:03:06 16:43:01",
+    "dimensions": {
+      "width": 1365,
+      "height": 2048
+    },
+    "gps": {
+      "lat": 35.679742,
+      "lon": 139.808181
+    },
+    "localized": "Koto",
+    "country": "Japan",
+    "title": "The Blue Séance of Two Upturned Faces",
+    "alt": "Two young women stand side by side in near-darkness, both gazing upward with expressions of awe or wonder. A deep blue light illuminates the background wall, casting dramatic chiaroscuro across their faces. One wears a leather jacket over a white blouse, the other a shearling-collared coat and dark headband.",
+    "tags": [
+      "upward gaze",
+      "two figures",
+      "blue light",
+      "dark background",
+      "chiaroscuro",
+      "cinematic",
+      "atmospheric",
+      "dramatic lighting",
+      "women",
+      "contemplation",
+      "night",
+      "moody",
+      "dark",
+      "wonder",
+      "intimate atmosphere",
+      "Museum of Contemporary Art Tokyo",
+      "Ryuichi Sakamoto"
+    ],
+    "dateAdded": "2027-01-01T01:51:05.028Z"
+  },
+  {
     "filename": "DSC02946.jpg",
     "image": "/img/photos/DSC02946.jpg",
     "thumbnail": "/img/thumbnails/DSC02946.jpg",
